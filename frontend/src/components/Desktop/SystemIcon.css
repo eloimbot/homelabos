@@ -1,0 +1,109 @@
+.system-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(8px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+}
+
+.system-icon::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.01) 100%);
+    z-index: 1;
+}
+
+.system-icon::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, transparent 100%);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: xor;
+    -webkit-mask-composite: xor;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.system-icon:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.system-icon.dashboard {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(37, 99, 235, 0.1));
+    border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.system-icon.services {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(5, 150, 105, 0.1));
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.system-icon.appstore {
+    background: linear-gradient(135deg, rgba(236, 72, 153, 0.2), rgba(219, 39, 119, 0.1));
+    border: 1px solid rgba(236, 72, 153, 0.3);
+}
+
+.system-icon.proxmox {
+    background: linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(234, 88, 12, 0.1));
+    border: 1px solid rgba(249, 115, 22, 0.3);
+}
+
+.system-icon.settings {
+    background: linear-gradient(135deg, rgba(148, 163, 184, 0.2), rgba(100, 116, 139, 0.1));
+    border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.system-icon .material-symbols-outlined {
+    font-size: 32px;
+    z-index: 3;
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.3));
+    color: white;
+}
+
+.system-icon.dashboard .material-symbols-outlined {
+    color: #60a5fa;
+    filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.5));
+}
+
+.system-icon.services .material-symbols-outlined {
+    color: #34d399;
+    filter: drop-shadow(0 0 10px rgba(52, 211, 153, 0.5));
+}
+
+.system-icon.appstore .material-symbols-outlined {
+    color: #f472b6;
+    filter: drop-shadow(0 0 10px rgba(244, 114, 182, 0.5));
+}
+
+.system-icon.proxmox .material-symbols-outlined {
+    color: #fb923c;
+    filter: drop-shadow(0 0 10px rgba(251, 146, 60, 0.5));
+}
+
+.system-icon.settings .material-symbols-outlined {
+    color: #94a3b8;
+    filter: drop-shadow(0 0 10px rgba(148, 163, 184, 0.4));
+}
+
+.system-icon.files {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(14, 165, 233, 0.1));
+    border-color: rgba(56, 189, 248, 0.3);
+}
+
+.system-icon.files .material-symbols-outlined {
+    color: #38bdf8;
+    filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.5));
+}
